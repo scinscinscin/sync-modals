@@ -1,0 +1,19 @@
+{
+  "name": "@scinorandex/sync-modals",
+  "version": "0.0.1",
+  "description": "Synchronous React modals",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "react": "*"
+  },
+  "devDependencies": {
+    "@types/react": "*"
+  }
+}
